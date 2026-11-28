@@ -6,6 +6,10 @@ Bounty Hacker is a beginner-level TryHackMe room based on the Cowboy Bebop theme
 
 My approach involved port scanning, anonymous FTP enumeration, SSH password discovery with Hydra, and Linux privilege escalation through a sudo permission for `tar`.
 
+![Bounty Hacker room screenshot](images/bounty-hacker-room.jpg)
+
+*The room's Cowboy Bebop-themed page.*
+
 ## 1. Reconnaissance
 
 I started by scanning the target to identify open ports and the services running on them.

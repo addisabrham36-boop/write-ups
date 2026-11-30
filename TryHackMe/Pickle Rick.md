@@ -36,8 +36,8 @@ I saved `R1ckRul3s` as the username. I still needed the password, so I moved on 
 I used FFUF with the SecLists `common.txt` wordlist and checked for HTML, PHP, and TXT files:
 
 ```bash
-ffuf -u http://10.146.168.185/FUZZ \\
-  -w /usr/share/seclists/Discovery/Web-Content/common.txt \\
+ffuf -u http://10.146.168.185/FUZZ \
+  -w /usr/share/seclists/Discovery/Web-Content/common.txt \
   -mc 200 -t 100 -e .html,.php,.txt
 ```
 

@@ -17,7 +17,7 @@ The scan found two open TCP ports:
 
 The HTTP title was `Rick is sup4r cool`, so I opened the web server in Firefox.
 
-![Target homepage]<img src="images/Pickle-Rick/main.png" alt="Fowsniff website breach notice" width="680">
+<img src="images/Pickle-Rick/main.png" width="680">
 
 ## Finding the username in the page source
 

@@ -17,7 +17,7 @@ The scan found two open TCP ports:
 
 The HTTP title was `Rick is sup4r cool`, so I opened the web server in Firefox.
 
-<img src="../images/Pickle-Rick/main.png" width="680" height="400" alt="Target homepage">
+<img src="../images/Pickle-Rick/main.png" width="720" height="350" alt="Target homepage">
 
 ## Finding the username in the page source
 

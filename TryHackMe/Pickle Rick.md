@@ -17,7 +17,7 @@ The scan found two open TCP ports:
 
 The HTTP title was `Rick is sup4r cool`, so I opened the web server in Firefox.
 
-<img src="../images/Pickle-Rick/main.png" width="680" alt="Target homepage">
+<img src="../images/Pickle-Rick/main.png" width="680" height="400" alt="Target homepage">
 
 ## Finding the username in the page source
 
@@ -29,7 +29,8 @@ I opened Firefox Developer Tools and inspected the homepage HTML. There was a co
 
 I saved `R1ckRul3s` as the username. I still needed the password, so I moved on to discovering other files on the web server.
 
-![Username in the page source](images/Pickle-Rick/dev.png)
+
+<img src="../images/Pickle-Rick/dev.png" width="680" alt="Username in page source">
 
 ## Finding the password with FFUF
 
@@ -62,7 +63,7 @@ Username: R1ckRul3s
 Password: Wubbalubbadubdub
 ```
 
-![Password in robots.txt](images/Pickle-Rick/robot.png)
+<img src="../images/Pickle-Rick/robot.png" width="680" alt="Password in robots.txt">
 
 ## Logging in and testing command execution
 
@@ -76,7 +77,8 @@ whoami
 
 I did this while I was still using the browser. It was a quick way to check which Linux account the web application used to run commands. Only after this check did I set up the listener and send the reverse-shell command.
 
-![Rick Portal Command Panel](images/Pickle-Rick/cmd.png)
+
+<img src="../images/Pickle-Rick/cmd.png" width="680" alt="Rick Portal Command Panel">
 
 ## Getting a reverse shell
 

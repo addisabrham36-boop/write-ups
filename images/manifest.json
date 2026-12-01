@@ -1,6 +1,6 @@
 {
-  "total_images_referenced": 94,
-  "total_images_recovered": 93,
+  "total_images_referenced": 96,
+  "total_images_recovered": 95,
   "total_images_unrecovered": 1,
   "images": [
     {
@@ -652,6 +652,20 @@
       "filename": "f6dc7718-2531-4a1f-bb01-420888895af6.png",
       "local_path": "images/vulnversity/f6dc7718-2531-4a1f-bb01-420888895af6.png",
       "size_bytes": 29665,
+      "status": "recovered"
+    },
+    {
+      "room_folder": "library",
+      "filename": "347a1aa0-2265-4a04-8156-6474bb33f78f.png",
+      "local_path": "images/library/347a1aa0-2265-4a04-8156-6474bb33f78f.png",
+      "size_bytes": 255382,
+      "status": "recovered"
+    },
+    {
+      "room_folder": "library",
+      "filename": "e6933b0e-c197-44da-9bb5-41733e9cf827.png",
+      "local_path": "images/library/e6933b0e-c197-44da-9bb5-41733e9cf827.png",
+      "size_bytes": 99436,
       "status": "recovered"
     }
   ],

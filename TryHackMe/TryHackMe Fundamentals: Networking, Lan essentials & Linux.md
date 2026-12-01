@@ -6,7 +6,7 @@
 
 ---
 
-## 📑 Overview & Objectives
+## Overview & Objectives
 
 In this writeup, we cover the foundational building blocks required for offensive and defensive operations across two primary pillars:
 1. **Linux Operating System Architecture:** File system hierarchy, permissions, ownership, process tracking, and secure remote administration.
@@ -225,7 +225,7 @@ tcpdump -r traffic_capture.pcap -nn -X | head -n 30
 
 ---
 
-## 🎯 Summary & Key Takeaways
+## Summary & Key Takeaways
 
 1. **Linux System Administration:** A thorough understanding of permissions (`chmod`, `chown`), directory hierarchy (`/proc`, `/etc`, `/var/log`), and SUID execution is essential for both system hardening and privilege escalation.
 2. **Network Protocol Mechanics:** The interaction between Layer 2 (ARP/MAC), Layer 3 (IP/Routing), and Layer 4 (TCP Handshakes/UDP) forms the foundation of all communication across enterprise and lab environments.

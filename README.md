@@ -32,6 +32,7 @@ The write-ups are organized logically by platform or topic:
 | [TryHackMe AIRPLANE](./TryHackMe/TryHackMe%20AIRPLANE%20.md) | Black Box CTF | Directory fuzzing, Local File Inclusion (LFI), gdb sudo privilege escalation |
 | [TryHackMe MR.Robot](./TryHackMe/TryHackMe%20MR.Robot%20%20.md) | Web & Privesc | Robots.txt discovery, WordPress brute force, Theme Editor RCE, SUID nmap |
 | [Tryhackme : python playground walkthrough](./TryHackMe/Tryhackme%20%20%3A%20python%20playground%20walkthrough.md) | Hard CTF | Client-side JS bypass, Python jailbreak, Shared mount SUID escape |
+| [Library :TryHackMe walkthrough](./TryHackMe/Library%20%3ATryHackMe%20walkthrough.md) | Easy CTF | Nmap, FFUF web enumeration, robots.txt, Hydra SSH brute force, sudo Python `bak.py` privesc |
 
 ---
 

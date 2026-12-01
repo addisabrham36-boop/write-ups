@@ -18,7 +18,13 @@ we can see there are multiple ports open and some services under them .(lets do 
 #for this question i need to do some research so follow up:
 so first i need to check the devices so when i did that i found there was a problem for microsoft-ds currently running on port 445 on the server so lets dig in ,in that case i can nmap to see if microsoft-ds is vulnerable or not an also can find what is the machine vulnerable for.... after all that i found that the device got a problem called ms17-010.
 ```
-
+> **Technical Note — Understanding `microsoft-ds` & Port 445:**
+> 
+> In networking, well-known port numbers act like standardized service extensions. Whenever an analyst sees **Port 445** mapped to `microsoft-ds` in an Nmap scan, it immediately indicates the **SMB (Server Message Block)** protocol:
+> 
+> $$\text{Port 445} \longrightarrow \text{microsoft-ds} \longrightarrow \text{SMB over TCP}$$
+> 
+> Historically, Microsoft ran legacy SMB over a **NetBIOS** wrapper on **Port 139**. Beginning with Windows 2000, Microsoft updated the architecture to run SMB natively over raw TCP via **Port 445** and registered this direct transport implementation under the official service name `microsoft-ds`.
 ![Nmap script vulnerability scan output](../images/blue/4a626378-599e-45a0-9d7b-65c5f1ef30ba.png)
 
 *   in this room i have to find out how to use that vulnerablity to my advantage so it can help for the next room(gain access).
@@ -187,7 +193,7 @@ there is the file so lets open it and copy the flag
 Flag2? This flag can be found at the location where passwords are stored within Windows.
 ```
 
-i got the hint so let go there : so passwordsare stored within windows inside this path `C:\Windows\System32\config`
+i got the hint so let go there : so passwords are stored within windows inside this path `C:\Windows\System32\config`
 
 my jop it to navigate there and copy the flag:
 
@@ -210,10 +216,39 @@ to do that i install a tool called `freerdp` after installing it .
 
 ❯ `xfreerdp3 /u:Jon /p:'alqfna22' /v:10.80.130.156` i use this command to connect to the server so the command will automatically open GUI version of itself to access the server:
 
+> **Technical Note — Discovering RDP (`ms-wbt-server` / Port 3389):**
+> 
+> In the initial Nmap recon scan, **Port 3389** appeared as `open` under the service name `ms-wbt-server` (Microsoft Windows Based Terminal Server). 
+> 
+> $$\text{Port 3389} \longrightarrow \text{ms-wbt-server} \longrightarrow \text{RDP (Remote Desktop Protocol)}$$
+> 
+> Once Hashcat revealed Jon's plaintext password (`alqfna22`), targeting the open Port 3389 with `xfreerdp3` allowed us to transition from a CLI session to an interactive GUI desktop environment.
+
 ![Connecting to target via RDP using xfreerdp](../images/blue/0fc065ea-6f4c-41b1-b11e-96d3b0241c89.png)
 
 ![RDP desktop session opened](../images/blue/575b6be3-343a-4c8c-9606-51c2c83b3d62.png)
 
 ![Viewing Jon desktop and completed flags](../images/blue/d7e1c4a0-3689-4207-90a5-d014e1cfce8c.png)
+
+## Appendix: Real-World Malware Mechanics of EternalBlue (MS17-010)
+
+To understand why the EternalBlue exploit is so dangerous, we can look at how threat actors weaponized this exact vulnerability to create automated, self-propagating global malware outbreaks.
+
+### 1. Zero-Click Propagation (No Phishing Required)
+Standard trojans and malware depend on social engineering—requiring a human victim to click a malicious link or open an email attachment. In contrast, an EternalBlue-powered network worm operates completely **zero-click**:
+
+1. The worm automatically scans local subnets (e.g., `192.168.1.0/24`) or random public IP ranges listening on **TCP Port 445** (`microsoft-ds`).
+2. When it identifies an active SMBv1 port, it transmits the specialized memory-corruption exploit payload.
+3. It triggers the kernel buffer overflow in the Windows `srv.sys` driver, executing code and installing the malware on the new victim machine in a fraction of a second—without any human interaction.
+
+### 2. Lateral Movement & Credential Harvesting
+Advanced worms like NotPetya did not rely on EternalBlue alone. Once they successfully compromised an initial host on an enterprise network:
+* They used built-in memory inspection tools (such as *Mimikatz*) to extract cached domain credentials, plaintext passwords, and NTLM hashes from memory.
+* If a neighboring computer happened to be patched against EternalBlue, the malware would pivot and use the harvested credentials to execute payloads remotely via **PsExec** or **WMI**—effectively using EternalBlue as the initial wedge to compromise an entire corporate domain.
+
+### 3. Famous Real-World Malware Built on EternalBlue
+* **WannaCry (May 2017):** Infected over 200,000 machines across 150 countries in a matter of hours. It paralyzed the UK National Health Service (NHS), forcing hospitals to divert emergency ambulances and crippling global factories.
+* **NotPetya (June 2017):** Masqueraded as ransomware but functioned as destructive **wiper malware**. It crippled global shipping giant Maersk, multinational pharmaceutical companies, and financial infrastructure, causing over $\$10$ billion in global economic damages.
+* **Retadup & TrickBot:** Utilized EternalBlue as a propagation module to stealthily spread cryptocurrency miners and banking trojans across corporate networks.
 
 ***Thank you for reading!***

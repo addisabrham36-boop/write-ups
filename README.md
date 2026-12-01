@@ -26,6 +26,7 @@ The write-ups are organized logically by platform or topic:
 | [TryHackMe Fundamentals: Networking, Lan essentials & Linux](./TryHackMe/TryHackMe%20Fundamentals%3A%20Networking%2C%20Lan%20essentials%20%26%20Linux.md) | Fundamentals | Linux FHS, SUID, permissions, OSI vs TCP/IP, ARP, DHCP, Nmap, Wireshark |
 | [TryhackMe OWASP Top 10 2025: Room IAAA Failures](./TryHackMe/TryhackMe%20OWASP%20Top%2010%202025.%20Room%3A%20IAAA%20Failures.md) | Web Security | OWASP Top 10, IDOR, Broken Access Control, Authentication Failures |
 | [OhSINT Try Hack Me ROOM:](./TryHackMe/OhSINT%20Try%20Hack%20Me%20ROOM:.md) | OSINT | Reconnaissance, Social Media Intelligence, EXIF metadata analysis |
+| [RootMe](./TryHackMe/RootMe.md) | Web & Privesc | FFUF, PHP file upload, reverse shell, SUID Python |
 | [Vulnversity TryHackMe](./TryHackMe/Vulnversity%20%20TryHackMe.md) | Web & Privesc | Reconnaissance, File Upload Extension Bypass, SUID systemctl exploit |
 | [Blue TryHackMe](./TryHackMe/Blue%20TryHackMe%20.md) | Network Exploitation | EternalBlue (MS17-010), Metasploit, Post-exploitation, Hash dumping |
 | [TryHackMe AIRPLANE](./TryHackMe/TryHackMe%20AIRPLANE%20.md) | Black Box CTF | Directory fuzzing, Local File Inclusion (LFI), gdb sudo privilege escalation |

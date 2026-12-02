@@ -20,6 +20,7 @@ A collection of penetration testing walkthroughs, CTF write-ups, and security la
 | [Pickle Rick](./TryHackMe/Pickle%20Rick.md) | Easy CTF | Nmap, FFUF, source inspection, command injection, `sudo` privilege escalation |
 | [RootMe](./TryHackMe/RootMe.md) | Web & Privesc | FFUF, PHP file upload bypass, reverse shell, SUID Python |
 | [Library](./TryHackMe/Library%20:TryHackMe%20walkthrough.md) | Easy CTF | Nmap, FFUF, `robots.txt`, Hydra SSH brute force, `sudo` Python `bak.py` privesc |
+| [Thompson](./TryHackMe/Thompson%20%3A%20TryHackMe.md) | Easy CTF | Nmap, Apache Tomcat Manager WAR deploy, reverse shell, writable cron script privesc |
 | [Vulnversity](./TryHackMe/Vulnversity%20%20TryHackMe.md) | Web & Privesc | Reconnaissance, file upload extension bypass, SUID `systemctl` exploit |
 | [Blue](./TryHackMe/Blue%20TryHackMe%20.md) | Network Exploitation | EternalBlue (MS17-010), Metasploit, post-exploitation, hash dumping |
 | [Airplane](./TryHackMe/TryHackMe%20AIRPLANE%20.md) | Black Box CTF | Directory fuzzing, Local File Inclusion (LFI), `gdb` sudo privilege escalation |

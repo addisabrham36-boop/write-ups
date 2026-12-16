@@ -4,6 +4,7 @@ A collection of penetration testing walkthroughs, CTF write-ups, and security la
 
 ## Repository Structure
 
+- [`KC7/`](./KC7) — Blue team and threat hunting investigations using Kusto Query Language (KQL).
 - [`PortSwigger-Web-Security/`](./PortSwigger-Web-Security) — Web Security Academy lab walkthroughs focusing on API and web vulnerabilities.
 - [`TryHackMe/`](./TryHackMe) — Room write-ups covering reconnaissance, exploitation, network services, and Linux/Windows privilege escalation.
 - [`images/`](./images) — Local screenshots and supporting assets referenced by the write-ups.
@@ -33,6 +34,12 @@ A collection of penetration testing walkthroughs, CTF write-ups, and security la
 | Lab / Topic | Category | Description |
 |:---|:---:|:---|
 | [API Testing](./PortSwigger-Web-Security/API%20Test.md) | API Security | API reconnaissance, exploiting endpoints via documentation, hidden parameter discovery |
+
+## KC7
+
+| Investigation / Write-Up | Category | Topics / Techniques |
+|:---|:---:|:---|
+| [JoJo's Hospital Ransomware Investigation](./KC7/JoJo's%20Hospital%20Ransomware%20Investigation.md) | Threat Hunting / DFIR | KQL, ransomware triage, process/network/passive DNS analysis, data exfiltration, auth logs |
 
 ---
 

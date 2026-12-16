@@ -40,6 +40,7 @@ A collection of penetration testing walkthroughs, CTF write-ups, and security la
 | Investigation / Write-Up | Category | Topics / Techniques |
 |:---|:---:|:---|
 | [JoJo's Hospital Ransomware Investigation](./KC7/JoJo's%20Hospital%20Ransomware%20Investigation.md) | Threat Hunting / DFIR | KQL, ransomware triage, process/network/passive DNS analysis, data exfiltration, auth logs |
+| [JoJo's Hospital Ransomware Investigation (Section 2)](./KC7/JoJo's%20Hospital%20Ransomware%20Investigation_sec-2.md) | Threat Hunting / DFIR | KQL, malvertising, Cobalt Strike initial access, network discovery, credential theft |
 
 ---
 
